@@ -1,0 +1,89 @@
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+}
+
+.container {
+  text-align:center;
+  background: white;
+  padding: 5vw; 
+  border-radius: 19px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  width: 80%;
+  max-width: 400px;
+  position: relative;
+  right: 100px; 
+}
+
+#stopwatch {
+  font-size: 8vw; 
+  font-weight: bold;
+  margin-bottom: 20px;
+  letter-spacing: 2px;
+}
+
+button {
+  padding: 2vw 4vw; 
+  font-size: 4vw;
+  margin: 5px;
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+#on {
+  background: #4CAF50;
+  color: white;
+}
+
+#on:hover {
+  background: #4e8ddf;
+}
+
+#reset {
+  background: #f44336;
+  color: white;
+
+}
+
+#reset:hover {
+  background: #d32f2f;
+}
+
+
+@media (max-width: 480px) {
+  #stopwatch {
+    font-size: 12vw;
+  }
+  button {
+    font-size: 5vw;
+    width: 100%;
+    margin-top: 10px;
+  }
+}
+
+
+@media (min-width: 768px) {
+  #stopwatch {
+    font-size: 4rem;
+  }
+  button {
+    font-size: 1.2rem;
+    padding: 12px 24px;
+  }
+}
+ #uu{
+        color:darkmagenta;
+        text-align: center;
+        position: relative;
+        bottom: 200px;
+        left:240px; 
+
+    }
